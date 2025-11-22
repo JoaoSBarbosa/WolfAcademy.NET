@@ -1,0 +1,125 @@
+############################
+# .NET / C# / Visual Studio
+############################
+
+# Compiled binaries
+bin/
+obj/
+out/
+
+# Build results
+*.dll
+*.exe
+*.app
+*.so
+*.dylib
+*.pdb
+
+# Publish
+publish/
+*.pubxml
+*.publishproj
+
+# Roslyn
+*.cache/
+*.ide/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+############################
+# Logs
+############################
+
+*.log
+logs/
+log/
+
+############################
+# OS generated files
+############################
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux / Mac
+*.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+
+############################
+# IDEs and Editors
+############################
+
+# VSCode
+.vscode/
+.history/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Visual Studio
+.vs/
+
+############################
+# Packages
+############################
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+
+# Node (if using tools)
+node_modules/
+
+############################
+# Sensitive files
+############################
+
+# Connection strings
+appsettings.json
+appsettings.Development.json
+secrets.json
+
+# Environment variables
+.env
+*.env.local
+
+############################
+# Test-related
+############################
+
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+############################
+# Others
+############################
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# SQL files generated
+*.mdf
+*.ldf
+
+############################
+# Python (if used for scripts)
+############################
+
+__pycache__/
+*.pyc
